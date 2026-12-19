@@ -1,5 +1,7 @@
 # MuseSquad Quick Start
 
+[![CI](https://github.com/arghhub666/musesquad-quick-start/actions/workflows/ci.yml/badge.svg)](https://github.com/arghhub666/musesquad-quick-start/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE) [![Agensi](https://img.shields.io/badge/Agensi-free_skill-7c3aed)](https://agensi.io/skills/musesquad-quick-start)
+
 A free AI-agent skill that walks you through your first session with
 MuseSquad, the free app that keeps
 your Muse, Claude, Gemini, Antigravity and Flow accounts signed in side by
@@ -59,3 +61,17 @@ writes the task text for each slot. The MuseSquad app stays free either way.
 
 MuseSquad is an independent tool and is not affiliated with Anthropic,
 Google, or the Muse service.
+
+## What's inside
+
+This repository contains the complete free skill package:
+
+- `SKILL.md`
+- `LICENSE` - MIT License
+- `.github/workflows/ci.yml` - automated checks that run on every push
+
+The same skill is also listed for free on Agensi: https://agensi.io/skills/musesquad-quick-start
+
+## License
+
+[MIT](LICENSE). Copyright (c) 2026 ARGH.
